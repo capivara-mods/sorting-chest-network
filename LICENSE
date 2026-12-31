@@ -1,0 +1,27 @@
+Sorting Chest Network — Minecraft Bedrock add-on
+Copyright (c) 2026 Adriano Rodrigues. All rights reserved.
+
+This add-on (behavior pack, resource pack, scripts, models, textures and tools) is
+proprietary. You may download it from its official page and use it in your own
+worlds and servers.
+
+You may NOT, without written permission from the author:
+- copy, re-upload, mirror or redistribute it, in whole or in part, on any site;
+- modify it and publish the modified version;
+- use its code, models or textures in other add-ons;
+- sell it or put it behind a paywall or link shortener.
+
+Todos os direitos reservados. Não copie, não republique e não redistribua este
+add-on, nem partes dele, sem autorização por escrito do autor.
+
+Third-party notice / Aviso de terceiros
+---------------------------------------
+The "Find item" chest screen (resource pack file ui/server_form.json) is adapted
+from Chest-UI (https://github.com/Herobrine643928/Chest-UI), created by LeGend077
+and maintained by Herobrine643928 and LeGend077, licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Changes: rewritten as a 9 x 7 grid
+with tabs, item counts and page arrows, and a router that keeps the normal form
+screen working. That part is used under CC BY 4.0, not under the terms above.
+
+A tela "Buscar item" (ui/server_form.json do resource pack) é adaptada do Chest-UI,
+licenciado sob CC BY 4.0; essa parte segue a CC BY 4.0, não os termos acima.

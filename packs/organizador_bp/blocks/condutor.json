@@ -1,0 +1,107 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "org:condutor",
+      "menu_category": {
+        "category": "items"
+      },
+      "states": {
+        "org:n": [
+          "nada",
+          "cano",
+          "bau"
+        ],
+        "org:s": [
+          "nada",
+          "cano",
+          "bau"
+        ],
+        "org:e": [
+          "cano",
+          "nada",
+          "bau"
+        ],
+        "org:w": [
+          "cano",
+          "nada",
+          "bau"
+        ],
+        "org:u": [
+          "nada",
+          "cano",
+          "bau"
+        ],
+        "org:d": [
+          "nada",
+          "cano",
+          "bau"
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": {
+        "identifier": "geometry.org_condutor",
+        "bone_visibility": {
+          "n": "q.block_state('org:n') != 'nada'",
+          "n_anel": "q.block_state('org:n') == 'cano'",
+          "n_flange": "q.block_state('org:n') == 'bau'",
+          "s": "q.block_state('org:s') != 'nada'",
+          "s_anel": "q.block_state('org:s') == 'cano'",
+          "s_flange": "q.block_state('org:s') == 'bau'",
+          "e": "q.block_state('org:e') != 'nada'",
+          "e_anel": "q.block_state('org:e') == 'cano'",
+          "e_flange": "q.block_state('org:e') == 'bau'",
+          "w": "q.block_state('org:w') != 'nada'",
+          "w_anel": "q.block_state('org:w') == 'cano'",
+          "w_flange": "q.block_state('org:w') == 'bau'",
+          "u": "q.block_state('org:u') != 'nada'",
+          "u_anel": "q.block_state('org:u') == 'cano'",
+          "u_flange": "q.block_state('org:u') == 'bau'",
+          "d": "q.block_state('org:d') != 'nada'",
+          "d_anel": "q.block_state('org:d') == 'cano'",
+          "d_flange": "q.block_state('org:d') == 'bau'"
+        }
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "org_condutor",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -4,
+          4,
+          -4
+        ],
+        "size": [
+          8,
+          8,
+          8
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -4,
+          4,
+          -4
+        ],
+        "size": [
+          8,
+          8,
+          8
+        ]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.8
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 3
+      },
+      "minecraft:display_name": "tile.org:condutor.name",
+      "minecraft:map_color": "#c0652e"
+    }
+  }
+}

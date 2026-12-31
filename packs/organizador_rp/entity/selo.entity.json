@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "org:selo",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/org_selo"
+      },
+      "geometry": {
+        "default": "geometry.org_selo"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

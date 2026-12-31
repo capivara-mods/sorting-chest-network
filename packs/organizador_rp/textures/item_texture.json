@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "organizador",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "org_bau": {
+      "textures": "textures/items/org_bau"
+    },
+    "org_mapeador": {
+      "textures": "textures/items/org_mapeador"
+    },
+    "org_guia": {
+      "textures": "textures/items/org_guia"
+    }
+  }
+}
